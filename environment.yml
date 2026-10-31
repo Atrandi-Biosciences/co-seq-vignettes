@@ -1,0 +1,29 @@
+name: atrandi-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  ## Core data stack, pinned to the versions the vignette was validated with
+  - mudata=0.4.1
+  - anndata=0.13.4
+  - h5py=3.16.0
+  - numpy=2.5.4
+  - pandas=3.1.0
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - matplotlib=3.11.2
+  ## Analysis and plotting
+  - plotnine=0.15.0
+  - polars=1.33.1
+  - scanpy=1.11.4
+  - scikit-image=0.26.0      # used by scanpy's scrublet
+  - igraph=0.10.17
+  - python-igraph=0.11.9     # leiden(flavor="igraph")
+  - texttable=1.7.0
+  ## Notebook and tests
+  - jupyter
+  - notebook
+  - pytest
+  - pip
+  - pip:
+      - -e .
