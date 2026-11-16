@@ -216,3 +216,7 @@ library(SingleCellExperiment)
 
 mae <- readH5MU("data/pbmc_2donor_example.r_compat.h5mu")
 ```
+
+## License
+
+This repository, including the `laima` package and the vignettes, is licensed under the GNU General Public License v3.0 or later. See [LICENSE](LICENSE) for the full text.
